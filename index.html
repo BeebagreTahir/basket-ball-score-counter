@@ -1,0 +1,66 @@
+<!-- <html>
+<head>
+<link rel="stylesheet" href="index.css">
+</head>
+<body>
+<span id="numl-el"></span>
+<span id="num2-el"></span>
+<br>
+<button onclick="adding()">Add</button>
+<button onclick="subtracting()">Subtract</button>
+<button onclick="dividing()">Divide</button>
+<button onclick="multiplying()">Multiply</button>
+<br>
+<span id="sum-el">Sum: </span>
+<span id="sum-el1"></span>
+<script src="script.js"></script>
+</body>
+</html> -->
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scoreboard</title>
+    <link rel="stylesheet" href="style.css">
+    
+       
+</head>
+<body>
+    <div class="scoreboard">
+        <div class="team">
+            <h2>HOME</h2>
+            <div class="display">
+                <span class="score" id="home-score">0</span>
+            </div>
+            <div class="buttons">
+                <button class="btn" onclick="changeScore('home', 1)">+1</button>
+                <button class="btn" onclick="changeScore('home', 2)">+2</button>
+                <button class="btn" onclick="changeScore('home', 3)">+3</button>
+            </div>
+        </div>
+
+        <div class="team">
+            <h2>GUEST</h2>
+            <div class="display">
+                <span class="score" id="guest-score">0</span>
+            </div>
+            <div class="buttons">
+                <button class="btn" onclick="changeScore('guest', 1)">+1</button>
+                <button class="btn" onclick="changeScore('guest', 2)">+2</button>
+                <button class="btn" onclick="changeScore('guest', 3)">+3</button>
+            </div>
+
+        </div>
+        <button onclick="newGame()">New Game</button>
+        <p style="color: red;" class="leading-team"></p>
+    </div>
+
+    <script src="script.js">
+        // Your JS goes here
+    </script>
+</body>
+</html>
